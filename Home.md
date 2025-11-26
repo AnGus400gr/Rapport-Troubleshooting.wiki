@@ -1,1 +1,2 @@
 Welcome to the Rapport-Troubleshooting wiki!
+git clone https://github.com/EphecLLN/template-rapport-troubleshooting.wiki.git

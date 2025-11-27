@@ -41,9 +41,7 @@ Le problème est que le serveur DNS n'accepte pas les requêtes du client. C'est
 En effet, on constate que l'adresse ip réseau 192.168.1.0/24 n'est pas la bonne. L'adresse ip réseau dans lequel se trouve le client est 192.168.0.0/24.
 
 ## 4. Proposition de solution 
-Une fois le problème identifié, il faut le corriger.  
 
-- Expliquez les changements effectués pour rétablir l'état attendu du système. 
-- Validez votre résolution :
-  * donnez les commandes à utiliser pour prouver que le bug est résolu. 
-  * montrer une preuve (screenshot) que c'est bien le cas
+<img width="803" height="87" alt="Capture_decran_du_2025-11-27_14-20-57" src="https://github.com/user-attachments/assets/0201bae2-6b20-46f7-9365-c8107cffac3d" />
+
+Comme on peut le voir, le ping vers www.woodytoys.lab fonctionne bel et bien.

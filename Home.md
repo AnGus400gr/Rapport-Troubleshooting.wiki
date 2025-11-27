@@ -38,9 +38,11 @@ Le problème est que le serveur DNS n'accepte pas les requêtes du client. C'est
 
 <img width="804" height="356" alt="Capture d&#39;écran 2025-11-26 231502" src="https://github.com/user-attachments/assets/ca49743b-6041-41a2-89ed-05e232c01de0" />
 
-En effet, on constate que l'adresse ip réseau 192.168.1.0/24 n'est pas la bonne. L'adresse ip réseau dans lequel se trouve le client est 192.168.0.0/24.
+En effet, on constate que l'adresse ip réseau 192.168.1.0/24 n'est pas la bonne.
 
 ## 4. Proposition de solution 
+
+L'adresse ip réseau dans lequel se trouve le client est 192.168.0.0/24.
 
 <img width="803" height="87" alt="Capture_decran_du_2025-11-27_14-20-57" src="https://github.com/user-attachments/assets/0201bae2-6b20-46f7-9365-c8107cffac3d" />
 
